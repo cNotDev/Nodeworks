@@ -1,0 +1,30 @@
+13/04/2024 23:52
+magic system thing (sustem lmao)
+
+catalist for reactions:
+    amethist and tin
+reagents:
+    minerals such as basalt
+fuel:
+    literally fuel?
+    like oils and such
+
+examples:
+
+    dessecation spell:
+        catalist:
+            amethist
+        reagents:
+            rock salt
+            saturo oil
+        result:
+            dries the target of their internal fluids
+
+    saturation spell:
+        catalist:
+            tin
+        reagents:
+            rock salt                               yummy foods!!
+            saturo oil
+        result:
+            feeds or something idk

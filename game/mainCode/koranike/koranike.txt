@@ -1,0 +1,28 @@
+
+--<verbs>--
+[kareti: act]  [atorati: protect]  [boreti: attack]  [raneti: look]  [ratutevo: thinking]  [raka: transform]  [rare: defy]  [rasi: restart]  [kanopi: equip]  [karitevo: wander]  [vi: like]  [pavi: talk]  [r&pavi: whisper]  [turare: fear]  [nuvare: love]  [r&nure: hate]  [ranareti: help]  [kanesiti: draw]  [raviti: kill]  [virete: allow]  [kotuno: grow] 
+----
+
+--<nouns>--
+ [rani: eye]  [pani: face]  [pano: mouth]  [r&rani: proto-eye]  [ite: me]  [rote: you]  [nove: moon]  [beve: sun]  [kiva: time]  [nebi: sea]  [rano: life]  [ravi: death]  [sivo: plant]  [otu: void]  [ratu: mind]  [sikareti: act of nature]  [neri: water]  [nerisi: rain]  [nopi: equipment]  [nope: item]  [r&nite: they]  [atosi: nut]  [aporati: settlement]  [vosi: machine]  [vosireti: mechanist]  [rateni: book]  [rateri: ink]  [sikorani: rani]  [sekoveti: moon-guard]  [bonopano: sharp-face]  [nebitora: sea-animal]  [botonerisivo: spear-reed]  [sika: nature]  [tokoniti: cave]  [ranareti: help]  [ipeni: name]  [vu: neutral]  [natopi: shield]  [bovepi: sword]  [bakonopi: pickaxe]  [povopi: axe]  [toponapi: axe]  [koto: rock]  [atora: guard]  [nako: ground]  [&tika: basalt]  [rosiva: mushroom]  [tukatovo: pumpkin]  [kanesi: drawing]  [konesi: letter]  [veseri: god]  [kapo: thing]  ['ono: now]  [vonevi: language]  [vonevi: language]  [vonevi: language] [teboke: bow]
+----
+
+--<subjects>--
+ [ite: me]  [rote: you]  [r&nite: they] 
+----
+
+--<adjectives>--
+ [tuko: big]  [nora: round]  [otu: void]  [nere: wet]  [tonere: dry]  [r&ko: small]  [bono: sharp]  [turare: fear]  [turaro: scary]  [nuvare: love]  [r&nure: hate]  [vir&kapo: powerful]  [rino: good]  [tori: bad]  [&tu: dead]  [t&tu: hurt]  [vu: neutral]  [vutu: fine]  [topo: soft]  [ratuni: smart]  [povo: hard]  [rise: cold]  [vino: hot]  [vove: new]  [rove: old]  [vive: kindness]  [nara: black]  [venora: red]  [bevenora: vermilion]  [vebenora: orange]  [bebenora: amber]  [benora: yellow]  [sibenora: chartreuse]  [sinora: green]  [nesinora: teal]  [nenora: blue]  [vevora: violet]  [nevora: purple]  [venevora: magenta]  [kara: white] 
+----
+
+--<connectives>--
+ [pi: are]  [kopi: be]  [tono: not]  [ne: and] 
+----
+
+--<virtues>--
+ [ri: correct]  [r&: wrong]  [viturare: fearful]  [vinuvare: lovely]  [vir&nure: hateful]  [vir&kapo: powerful]  [vir&tokapo: weak]  [rino: good]  [tori: bad]  [topo: soft]  [ratuni: smart]  [povo: hard]  [rise: cold]  [vino: hot]  [vove: new]  [rove: old]  [vivive: kind]  [visoreva: peaceful] 
+----
+
+--<everything else>--
+ [apo: equal]  [na: in]  [evo: towards]  [ratute: think]  [sisi: greetings]  [kono: after]  [to: no]  [resi: yes]  [ton&: not]  [tor&: almost]  [koni: up]  [tokoni: down]  [tokono: before]  [ritevo: wanderer]  [ritevoti: wandering]  [sini: sorry]  [iteti: i'm]  [vo: the]  [kapo: power]  [tokapo: weakness]  [birote: who]  [rokoni: why]  [eta: mine (my)]  [rokonevo: where]  [roni: you (formal)]  [sevi: please]  [va: many]  [soreva: peace] 
+----
